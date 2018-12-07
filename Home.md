@@ -2,7 +2,8 @@
 # WEB-MOBILE-COMPUTING
 # LAB ASSIGNMENT-3
 
-                                                        ### By,
+
+###                                                     By,
 
 ### 							Dileep Kumar Durgam(8)
 
