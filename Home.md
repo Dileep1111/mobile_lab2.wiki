@@ -33,3 +33,14 @@ We have two use cases .
 
 This part is for using twitter api and find friends list and show them in a tree visualization using d3.js
 
+![fig1](https://github.com/Dileep1111/mobile_lab2/blob/master/Source/ScreenShots/Twitter/lab22.png?raw=true)
+
+![fig2](https://github.com/Dileep1111/mobile_lab2/blob/master/Source/ScreenShots/Twitter/lab22.png?raw=true)
+
+![fig3](https://github.com/Dileep1111/mobile_lab2/blob/master/Source/ScreenShots/Twitter/lab2ii.png?raw=true)
+
+
+We got the twitter API from the developers.twitter . we get Consumer_key, Consumer_secret, access_token, access_token_secret. Then we saved the twitter data into a json format which we use it here.
+We used d3.js  to visualization of the tree of friends of the twitter data.
+
+
