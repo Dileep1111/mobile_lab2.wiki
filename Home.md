@@ -2,13 +2,13 @@
 # WEB-MOBILE-COMPUTING
 # LAB ASSIGNMENT-3
 
-                                                        **By,**
+                                                        ### By,
 
-							**Dileep Kumar Durgam(8)**
+### 							Dileep Kumar Durgam(8)
 
-							**Herbert(31)**
+### 							Herbert(31)
 
-							**Lab ID: 8**
+### 							Lab ID: 8
 
 
 
